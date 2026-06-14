@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@source "../index.html";
+@source "../../../hs-src/modules/__NAME__.module/module.html";
+
+.js-titolo {
+  opacity: 0;
+  transform: translateY(30px);
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "default": "Titolo di prova",
+    "label": "Titolo",
+    "locked": false,
+    "name": "titolo",
+    "required": false,
+    "type": "text"
+  }
+]

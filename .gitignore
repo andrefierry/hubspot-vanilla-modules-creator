@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+
+node_modules
+package-lock.json
+
+modules/*
+!modules/.gitkeep
+
+hs-src/assets/*
+!hs-src/assets/.gitkeep

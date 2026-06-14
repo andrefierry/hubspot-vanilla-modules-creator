@@ -1,0 +1,6 @@
+<div class="__NAME__ flex min-h-screen items-center justify-center bg-zinc-900">
+  <h1 class="js-titolo text-5xl font-bold text-white">{{ module.titolo }}</h1>
+</div>
+
+{{ require_css(get_asset_url('__HS_DEST__/assets/__NAME__/index.css')) }}
+{{ require_js(get_asset_url('__HS_DEST__/assets/__NAME__/index.js'), 'footer') }}
